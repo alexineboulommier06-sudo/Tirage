@@ -283,7 +283,7 @@ async function loadPlayers() {
 }
 
 function inviteMessage(p) {
-  return `Voici ton accès personnel pour le tirage du jour de Nacarion :\n${playerLink(p)}\n\n(Ton code joueur, si besoin : ${p.code}). Garde-le pour toi !`;
+  return `Voici ton accès personnel pour le tirage du jour :\n${playerLink(p)}\n\n(Ton code joueur, si besoin : ${p.code}). Garde-le pour toi !`;
 }
 
 function renderPlayers() {

@@ -454,7 +454,7 @@ app.get('/api/admin/draws.csv', requireAdmin, (req, res) => {
   }
   res.set({
     'Content-Type': 'text/csv; charset=utf-8',
-    'Content-Disposition': `attachment; filename="tirages-nacarion-${parisDay()}.csv"`,
+    'Content-Disposition': `attachment; filename="tirages-${parisDay()}.csv"`,
   });
   res.send('﻿' + lines.join('\r\n') + '\r\n'); // BOM : accents corrects dans Excel
 });
@@ -483,7 +483,7 @@ app.use((err, req, res, _next) => {
 });
 
 if (require.main === module) {
-  app.listen(PORT, () => console.log(`Nacarion — tirages : http://localhost:${PORT} (espace MJ : /mj)`));
+  app.listen(PORT, () => console.log(`Le tirage du jour : http://localhost:${PORT} (espace MJ : /mj)`));
 }
 
 module.exports = app;

@@ -470,7 +470,7 @@ for (const [route, file] of Object.entries(PAGES)) {
   app.get(route, (req, res) => res.sendFile(path.join(__dirname, file)));
 }
 for (const [route, file] of Object.entries(ASSETS)) {
-  app.get(route, (req, res) => res.sendFile(path.join(__dirname, file), { maxAge: '1h' }));
+  app.get(route, (req, res) => res.sendFile(path.join(__dirname, file)));
 }
 
 app.use('/api', (req, res) => res.status(404).json({ error: 'Adresse inconnue.' }));

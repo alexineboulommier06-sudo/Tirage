@@ -208,12 +208,6 @@ function extras() {
         ))),
     ));
   }
-  if (state.rules) {
-    nodes.push(h('details', { class: 'fold' },
-      h('summary', { text: 'Règles de la table' }),
-      h('dl', { class: 'rules' }, state.rules.flatMap(([t, d]) => [h('dt', { text: t }), h('dd', { text: d })])),
-    ));
-  }
   nodes.push(h('div', { class: 'footer-links' },
     h('button', {
       type: 'button', class: 'btn btn-ghost btn-sm', text: 'Se déconnecter de cet appareil',
